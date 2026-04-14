@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Olive Partners Limited</title>
+ 
+<link href=https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Inter:wght@300;400&display=swap rel="stylesheet">
+ 
+<style>
+ 
+html { scroll-behavior: smooth; }
+ 
+body {
+    margin:0;
+    font-family:'Inter', sans-serif;
+    background:#ffffff;
+    color:#2a2a2a;
+}
+ 
+/* NAV */
+.nav {
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#1f3a2c;
+    padding:18px 0;
+    z-index:1000;
+}
+ 
+.nav-inner {
+    width:85%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+ 
+.logo {
+    font-family:'Playfair Display', serif;
+    font-size:18px;
+    letter-spacing:1px;
+    color:#ffffff;
+}
+ 
+.nav a {
+    color:#ffffff;
+    text-decoration:none;
+    margin-left:28px;
+    font-size:12px;
+    letter-spacing:1.5px;
+    opacity:0.9;
+}
+ 
+.nav a:hover {
+    color:#C2A85A;
+}
+ 
+/* HERO */
+.hero {
+    height:100vh;
+    background:linear-gradient(rgba(20,40,25,0.75), rgba(20,40,25,0.75)),
+    url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c');
+    background-size:cover;
+    display:flex;
+    align-items:center;
+    color:white;
+}
+ 
+.container {
+    width:85%;
+    margin:auto;
+}
+ 
+.hero h1 {
+    font-family:'Playfair Display', serif;
+    font-weight:400;
+    font-size:60px;
+    line-height:1.2;
+    letter-spacing:0.5px;
+}
+ 
+.hero span {
+    color:#C2A85A;
+}
+ 
+.hero p {
+    margin-top:15px;
+    max-width:600px;
+    line-height:1.7;
+    opacity:0.9;
+}
+ 
+.btn {
+    background:#C2A85A;
+    padding:12px 28px;
+    display:inline-block;
+    margin-top:25px;
+    text-decoration:none;
+    color:#1f3a2c;
+    font-size:13px;
+    letter-spacing:1px;
+}
+ 
+/* SECTION */
+.section {
+    height:100vh;
+    display:flex;
+    align-items:center;
+    position:relative;
+    color:white;
+}
+ 
+.overlay {
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(20,40,25,0.75);
+}
+ 
+.content {
+    position:relative;
+    width:85%;
+    margin:auto;
+    max-width:650px;
+}
+ 
+.section h1 {
+    font-family:'Playfair Display', serif;
+    font-weight:400;
+    font-size:48px;
+}
+ 
+.section p {
+    margin-top:10px;
+    line-height:1.7;
+    opacity:0.9;
+}
+ 
+/* CONTACT */
+.contact {
+    background:#1f3a2c;
+    color:white;
+    padding:120px 0;
+}
+ 
+.contact-grid {
+    display:flex;
+    gap:80px;
+}
+ 
+.contact-left {
+    width:40%;
+}
+ 
+.contact-right {
+    width:60%;
+}
+ 
+.label {
+    font-size:12px;
+    letter-spacing:1px;
+    color:#C2A85A;
+    margin-top:25px;
+}
+ 
+.value {
+    margin-top:5px;
+    line-height:1.6;
+}
+ 
+input, textarea {
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    background:transparent;
+    border:1px solid rgba(255,255,255,0.2);
+    color:white;
+}
+ 
+textarea {
+    height:120px;
+}
+ 
+button {
+    margin-top:20px;
+    width:100%;
+    padding:14px;
+    background:#C2A85A;
+    border:none;
+    color:#1f3a2c;
+    letter-spacing:1px;
+}
+ 
+/* FOOTER */
+.footer {
+    background:#111;
+    color:#aaa;
+    padding:40px;
+    font-size:13px;
+    text-align:center;
+}
+ 
+</style>
+</head>
+ 
+<body>
+ 
+<!-- NAV -->
+<div class="nav">
+    <div class="nav-inner">
+        <div class="logo">OLIVE PARTNERS LIMITED</div>
+        <div>
+            <a href="#home">HOME</a>
+            <a href="#strategy">STRATEGY</a>
+            <a href="#assisted">ASSISTED LIVING</a>
+            <a href="#approach">OUR APPROACH</a>
+            <a href="#contact">CONTACT</a>
+        </div>
+    </div>
+</div>
+ 
+<!-- HOME -->
+<div id="home" class="hero">
+    <div class="container">
+        <h1>Investing in the Future of <span>British Residential Property</span></h1>
+        <p>
+        Olive Partners Limited acquires, manages, and stewards high-quality residential real estate across the United Kingdom with a disciplined long-term approach.
+        </p>
+        <a href="#strategy" class="btn">EXPLORE STRATEGY</a>
+    </div>
+</div>
+ 
+<!-- STRATEGY -->
+<div id="strategy" class="section" style="background:url('https://images.unsplash.com/photo-1501183638710-841dd1904471'); background-size:cover;">
+    <div class="overlay"></div>
+    <div class="content">
+        <h1>Investment Strategy</h1>
+        <p>
+        Focused on long-term residential property ownership in areas supported by strong demand and sustainable fundamentals.
+        </p>
+    </div>
+</div>
+ 
+<!-- ASSISTED -->
+<div id="assisted" class="section" style="background:url('https://images.unsplash.com/photo-1581578731548-c64695cc6952'); background-size:cover;">
+    <div class="overlay"></div>
+    <div class="content">
+        <h1>Assisted Living</h1>
+        <p>
+        Expanding into supported housing through partnerships with experienced operators to meet evolving care needs.
+        </p>
+    </div>
+</div>
+ 
+<!-- APPROACH -->
+<div id="approach" class="section" style="background:url('https://images.unsplash.com/photo-1484154218962-a197022b5858'); background-size:cover;">
+    <div class="overlay"></div>
+    <div class="content">
+        <h1>Our Approach</h1>
+        <p>
+        A disciplined, long-term investment philosophy centred on stability, quality, and responsible ownership.
+        </p>
+    </div>
+</div>
+ 
+<!-- CONTACT -->
+<div id="contact" class="contact">
+    <div class="container">
+ 
+        <h1 style="font-family:'Playfair Display'; font-weight:400;">Contact Olive Partners</h1>
+ 
+        <div class="contact-grid">
+ 
+            <div class="contact-left">
+ 
+                <div class="label">ADDRESS</div>
+                <div class="value">
+                    13 Stilwell Drive<br>
+                    Uxbridge, UB8 3WF<br>
+                    United Kingdom
+                </div>
+ 
+                <div class="label">TELEPHONE</div>
+                <div class="value">
+                    07930187711<br>
+                    07961747621
+                </div>
+ 
+                <div class="label">EMAIL</div>
+                <div class="value">
+                    info@olivepartners.co.uk
+                </div>
+ 
+            </div>
+ 
+            <div class="contact-right">
+ 
+                <input placeholder="Full Name">
+                <input placeholder="Email Address">
+                <input placeholder="Phone Number">
+                <textarea placeholder="Message"></textarea>
+                <button>SEND ENQUIRY</button>
+ 
+            </div>
+ 
+        </div>
+ 
+    </div>
+</div>
+ 
+<!-- FOOTER -->
+<div class="footer">
+    © Olive Partners Limited<br><br>
+    Registered in England & Wales
+</div>
+ 
+</body>
+</html>
